@@ -1,0 +1,6 @@
+{
+  "name": "CampusFind",
+  "description": "Smart Campus Lost and Found Management System for reporting, matching, verifying, and recovering campus belongings.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
